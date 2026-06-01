@@ -34,11 +34,10 @@ Open `index.html` directly in your browser, or serve it locally:
 npx serve .
 ```
 
-```
-## 🔗 Live Demo
+<!-- ## 🔗 Live Demo
 
 _Add your deployed site link here._
-```
+-->
 
 ## 👤 Author
 
